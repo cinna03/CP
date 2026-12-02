@@ -1,0 +1,958 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="148" result="Passed" total="148" passed="148" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.1316412">
+  <test-suite type="TestSuite" id="1000" name="cinnarios" fullname="cinnarios" runstate="Runnable" testcasecount="148" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.131641" total="148" passed="148" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1164" name="Cinnarios.EditModeTests.dll" fullname="/Users/cikirezi/cinnarios/Library/ScriptAssemblies/Cinnarios.EditModeTests.dll" runstate="Runnable" testcasecount="148" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.119999" total="148" passed="148" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="75519" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1165" name="Cinnarios" fullname="Cinnarios" runstate="Runnable" testcasecount="148" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.118014" total="148" passed="148" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1166" name="Tests" fullname="Cinnarios.Tests" runstate="Runnable" testcasecount="148" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.116176" total="148" passed="148" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="AdviceRulesTests" fullname="Cinnarios.Tests.AdviceRulesTests" classname="Cinnarios.Tests.AdviceRulesTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.046651" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1003" name="MoveItAsksForANewSpotOfTheSamePainting" fullname="Cinnarios.Tests.AdviceRulesTests.MoveItAsksForANewSpotOfTheSamePainting" methodname="MoveItAsksForANewSpotOfTheSamePainting" classname="Cinnarios.Tests.AdviceRulesTests" runstate="Runnable" seed="260076390" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.011406" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1004" name="SmallerSuggestionsStayOffTheCurrentPrintAndAreSmaller" fullname="Cinnarios.Tests.AdviceRulesTests.SmallerSuggestionsStayOffTheCurrentPrintAndAreSmaller" methodname="SmallerSuggestionsStayOffTheCurrentPrintAndAreSmaller" classname="Cinnarios.Tests.AdviceRulesTests" runstate="Runnable" seed="694515153" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.013938" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="TooBigAsksForSmallerPrints" fullname="Cinnarios.Tests.AdviceRulesTests.TooBigAsksForSmallerPrints" methodname="TooBigAsksForSmallerPrints" classname="Cinnarios.Tests.AdviceRulesTests" runstate="Runnable" seed="33328755" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.003765" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1065" name="LockSequenceCases" fullname="Cinnarios.Tests.LockSequenceCases" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" testcasecount="17" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.008346" total="17" passed="17" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1083" name="ANewVisitCanReturnToScanningFromLocked" fullname="Cinnarios.Tests.LockSequenceCases.ANewVisitCanReturnToScanningFromLocked" methodname="ANewVisitCanReturnToScanningFromLocked" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="142666111" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000438" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1082" name="OnlyTheAllowedMovesSucceed" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.006241" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1066" name="OnlyTheAllowedMovesSucceed(Scanning,Aiming,True)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Scanning,Aiming,True)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="1206398201" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000912" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1067" name="OnlyTheAllowedMovesSucceed(Scanning,Positioning,False)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Scanning,Positioning,False)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="1103489193" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000221" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1068" name="OnlyTheAllowedMovesSucceed(Scanning,Locked,False)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Scanning,Locked,False)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="322148617" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000209" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1069" name="OnlyTheAllowedMovesSucceed(Scanning,Scanning,False)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Scanning,Scanning,False)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="1734430566" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000206" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1070" name="OnlyTheAllowedMovesSucceed(Aiming,Scanning,True)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Aiming,Scanning,True)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="1847404990" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000186" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1071" name="OnlyTheAllowedMovesSucceed(Aiming,Positioning,True)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Aiming,Positioning,True)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="1175535453" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000190" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1072" name="OnlyTheAllowedMovesSucceed(Aiming,Locked,False)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Aiming,Locked,False)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="22133136" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000187" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1073" name="OnlyTheAllowedMovesSucceed(Aiming,Aiming,False)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Aiming,Aiming,False)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="258397094" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000205" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1074" name="OnlyTheAllowedMovesSucceed(Positioning,Locked,True)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Positioning,Locked,True)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="331122574" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000184" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1075" name="OnlyTheAllowedMovesSucceed(Positioning,Scanning,True)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Positioning,Scanning,True)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="1364500043" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000192" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1076" name="OnlyTheAllowedMovesSucceed(Positioning,Aiming,False)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Positioning,Aiming,False)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="250370228" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000190" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1077" name="OnlyTheAllowedMovesSucceed(Positioning,Positioning,False)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Positioning,Positioning,False)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="1334346520" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000187" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1078" name="OnlyTheAllowedMovesSucceed(Locked,Positioning,True)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Locked,Positioning,True)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="665969786" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000202" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1079" name="OnlyTheAllowedMovesSucceed(Locked,Scanning,True)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Locked,Scanning,True)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="451520400" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000194" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1080" name="OnlyTheAllowedMovesSucceed(Locked,Aiming,False)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Locked,Aiming,False)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="1577250944" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000182" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1081" name="OnlyTheAllowedMovesSucceed(Locked,Locked,False)" fullname="Cinnarios.Tests.LockSequenceCases.OnlyTheAllowedMovesSucceed(Locked,Locked,False)" methodname="OnlyTheAllowedMovesSucceed" classname="Cinnarios.Tests.LockSequenceCases" runstate="Runnable" seed="43908197" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000187" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1005" name="PlacementRulesTests" fullname="Cinnarios.Tests.PlacementRulesTests" classname="Cinnarios.Tests.PlacementRulesTests" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.011273" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1007" name="AMissingSizeIsRefused" fullname="Cinnarios.Tests.PlacementRulesTests.AMissingSizeIsRefused" methodname="AMissingSizeIsRefused" classname="Cinnarios.Tests.PlacementRulesTests" runstate="Runnable" seed="1906929952" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.001913" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1010" name="AnOwnPieceLinkIsNotATry" fullname="Cinnarios.Tests.PlacementRulesTests.AnOwnPieceLinkIsNotATry" methodname="AnOwnPieceLinkIsNotATry" classname="Cinnarios.Tests.PlacementRulesTests" runstate="Runnable" seed="1752198382" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000514" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1008" name="ASixtyByEightyPrintCostsThreeHundredAndFortyDollars" fullname="Cinnarios.Tests.PlacementRulesTests.ASixtyByEightyPrintCostsThreeHundredAndFortyDollars" methodname="ASixtyByEightyPrintCostsThreeHundredAndFortyDollars" classname="Cinnarios.Tests.PlacementRulesTests" runstate="Runnable" seed="158121872" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.005674" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1009" name="ATryLinkKeepsThePaintingAndTheShop" fullname="Cinnarios.Tests.PlacementRulesTests.ATryLinkKeepsThePaintingAndTheShop" methodname="ATryLinkKeepsThePaintingAndTheShop" classname="Cinnarios.Tests.PlacementRulesTests" runstate="Runnable" seed="994857275" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000631" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1006" name="CentimetresBecomeMetresInOnePlace" fullname="Cinnarios.Tests.PlacementRulesTests.CentimetresBecomeMetresInOnePlace" methodname="CentimetresBecomeMetresInOnePlace" classname="Cinnarios.Tests.PlacementRulesTests" runstate="Runnable" seed="1720475574" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.001081" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1011" name="ScanningCanAimAndCannotLock" fullname="Cinnarios.Tests.PlacementRulesTests.ScanningCanAimAndCannotLock" methodname="ScanningCanAimAndCannotLock" classname="Cinnarios.Tests.PlacementRulesTests" runstate="Runnable" seed="374670070" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000194" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1030" name="PriceCases" fullname="Cinnarios.Tests.PriceCases" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" testcasecount="16" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.004935" total="16" passed="16" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1046" name="AMissingPaintingCannotBePriced" fullname="Cinnarios.Tests.PriceCases.AMissingPaintingCannotBePriced" methodname="AMissingPaintingCannotBePriced" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="51758065" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000695" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1047" name="ANegativeBasePriceIsRefused" fullname="Cinnarios.Tests.PriceCases.ANegativeBasePriceIsRefused" methodname="ANegativeBasePriceIsRefused" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="269883747" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000222" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1045" name="TheShopPriceFollowsTheArea" fullname="Cinnarios.Tests.PriceCases.TheShopPriceFollowsTheArea" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.002907" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1031" name="TheShopPriceFollowsTheArea(60,80,340)" fullname="Cinnarios.Tests.PriceCases.TheShopPriceFollowsTheArea(60,80,340)" methodname="TheShopPriceFollowsTheArea" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="265129786" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000364" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1032" name="TheShopPriceFollowsTheArea(100,100,550)" fullname="Cinnarios.Tests.PriceCases.TheShopPriceFollowsTheArea(100,100,550)" methodname="TheShopPriceFollowsTheArea" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="43940386" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000076" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1033" name="TheShopPriceFollowsTheArea(50,50,250)" fullname="Cinnarios.Tests.PriceCases.TheShopPriceFollowsTheArea(50,50,250)" methodname="TheShopPriceFollowsTheArea" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="1672866184" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000060" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1034" name="TheShopPriceFollowsTheArea(10,10,150)" fullname="Cinnarios.Tests.PriceCases.TheShopPriceFollowsTheArea(10,10,150)" methodname="TheShopPriceFollowsTheArea" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="1686047731" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000070" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1035" name="TheShopPriceFollowsTheArea(200,100,950)" fullname="Cinnarios.Tests.PriceCases.TheShopPriceFollowsTheArea(200,100,950)" methodname="TheShopPriceFollowsTheArea" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="1733942048" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000063" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1036" name="TheShopPriceFollowsTheArea(30,40,200)" fullname="Cinnarios.Tests.PriceCases.TheShopPriceFollowsTheArea(30,40,200)" methodname="TheShopPriceFollowsTheArea" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="389396726" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000084" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1037" name="TheShopPriceFollowsTheArea(80,80,410)" fullname="Cinnarios.Tests.PriceCases.TheShopPriceFollowsTheArea(80,80,410)" methodname="TheShopPriceFollowsTheArea" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="1903940024" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000061" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1038" name="TheShopPriceFollowsTheArea(120,90,580)" fullname="Cinnarios.Tests.PriceCases.TheShopPriceFollowsTheArea(120,90,580)" methodname="TheShopPriceFollowsTheArea" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="2052639788" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000067" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1039" name="TheShopPriceFollowsTheArea(40,60,250)" fullname="Cinnarios.Tests.PriceCases.TheShopPriceFollowsTheArea(40,60,250)" methodname="TheShopPriceFollowsTheArea" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="840938743" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000067" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1040" name="TheShopPriceFollowsTheArea(25,40,190)" fullname="Cinnarios.Tests.PriceCases.TheShopPriceFollowsTheArea(25,40,190)" methodname="TheShopPriceFollowsTheArea" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="488314369" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000056" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1041" name="TheShopPriceFollowsTheArea(15,20,160)" fullname="Cinnarios.Tests.PriceCases.TheShopPriceFollowsTheArea(15,20,160)" methodname="TheShopPriceFollowsTheArea" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="1150764657" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000072" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1042" name="TheShopPriceFollowsTheArea(90,90,470)" fullname="Cinnarios.Tests.PriceCases.TheShopPriceFollowsTheArea(90,90,470)" methodname="TheShopPriceFollowsTheArea" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="664754513" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000065" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1043" name="TheShopPriceFollowsTheArea(70,100,430)" fullname="Cinnarios.Tests.PriceCases.TheShopPriceFollowsTheArea(70,100,430)" methodname="TheShopPriceFollowsTheArea" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="1373506318" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000059" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1044" name="TheShopPriceFollowsTheArea(20,20,170)" fullname="Cinnarios.Tests.PriceCases.TheShopPriceFollowsTheArea(20,20,170)" methodname="TheShopPriceFollowsTheArea" classname="Cinnarios.Tests.PriceCases" runstate="Runnable" seed="1267820223" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000064" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1012" name="SizeCases" fullname="Cinnarios.Tests.SizeCases" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" testcasecount="15" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.004165" total="15" passed="15" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1029" name="AMissingNumberIsRefused" fullname="Cinnarios.Tests.SizeCases.AMissingNumberIsRefused" methodname="AMissingNumberIsRefused" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" seed="849292287" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000355" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1028" name="ANonPositiveSizeIsRefused" fullname="Cinnarios.Tests.SizeCases.ANonPositiveSizeIsRefused" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.001300" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1022" name="ANonPositiveSizeIsRefused(0,80,2)" fullname="Cinnarios.Tests.SizeCases.ANonPositiveSizeIsRefused(0,80,2)" methodname="ANonPositiveSizeIsRefused" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" seed="766704564" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000256" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1023" name="ANonPositiveSizeIsRefused(-1,80,2)" fullname="Cinnarios.Tests.SizeCases.ANonPositiveSizeIsRefused(-1,80,2)" methodname="ANonPositiveSizeIsRefused" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" seed="1274775750" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000061" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1024" name="ANonPositiveSizeIsRefused(60,0,2)" fullname="Cinnarios.Tests.SizeCases.ANonPositiveSizeIsRefused(60,0,2)" methodname="ANonPositiveSizeIsRefused" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" seed="72307866" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000059" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1025" name="ANonPositiveSizeIsRefused(60,-5,2)" fullname="Cinnarios.Tests.SizeCases.ANonPositiveSizeIsRefused(60,-5,2)" methodname="ANonPositiveSizeIsRefused" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" seed="39347251" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000060" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1026" name="ANonPositiveSizeIsRefused(60,80,0)" fullname="Cinnarios.Tests.SizeCases.ANonPositiveSizeIsRefused(60,80,0)" methodname="ANonPositiveSizeIsRefused" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" seed="1202778735" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000063" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1027" name="ANonPositiveSizeIsRefused(60,80,-2)" fullname="Cinnarios.Tests.SizeCases.ANonPositiveSizeIsRefused(60,80,-2)" methodname="ANonPositiveSizeIsRefused" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" seed="890016394" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000060" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1021" name="CentimetresBecomeMetres" fullname="Cinnarios.Tests.SizeCases.CentimetresBecomeMetres" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.001613" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1013" name="CentimetresBecomeMetres(1,1,1,0.01d,0.01d,0.01d)" fullname="Cinnarios.Tests.SizeCases.CentimetresBecomeMetres(1,1,1,0.01d,0.01d,0.01d)" methodname="CentimetresBecomeMetres" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" seed="2124448101" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000244" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1014" name="CentimetresBecomeMetres(10,20,3,0.1d,0.2d,0.03d)" fullname="Cinnarios.Tests.SizeCases.CentimetresBecomeMetres(10,20,3,0.1d,0.2d,0.03d)" methodname="CentimetresBecomeMetres" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" seed="1267283786" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000063" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1015" name="CentimetresBecomeMetres(60,80,2,0.6d,0.8d,0.02d)" fullname="Cinnarios.Tests.SizeCases.CentimetresBecomeMetres(60,80,2,0.6d,0.8d,0.02d)" methodname="CentimetresBecomeMetres" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" seed="1200724050" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000058" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1016" name="CentimetresBecomeMetres(100,50,4,1,0.5d,0.04d)" fullname="Cinnarios.Tests.SizeCases.CentimetresBecomeMetres(100,50,4,1,0.5d,0.04d)" methodname="CentimetresBecomeMetres" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" seed="976434582" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000064" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1017" name="CentimetresBecomeMetres(100,100,5,1,1,0.05d)" fullname="Cinnarios.Tests.SizeCases.CentimetresBecomeMetres(100,100,5,1,1,0.05d)" methodname="CentimetresBecomeMetres" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" seed="36199381" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000070" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1018" name="CentimetresBecomeMetres(40,60,2,0.4d,0.6d,0.02d)" fullname="Cinnarios.Tests.SizeCases.CentimetresBecomeMetres(40,60,2,0.4d,0.6d,0.02d)" methodname="CentimetresBecomeMetres" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" seed="1447833671" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000067" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1019" name="CentimetresBecomeMetres(200,100,2,2,1,0.02d)" fullname="Cinnarios.Tests.SizeCases.CentimetresBecomeMetres(200,100,2,2,1,0.02d)" methodname="CentimetresBecomeMetres" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" seed="815192859" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000061" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1020" name="CentimetresBecomeMetres(5,8,1,0.05d,0.08d,0.01d)" fullname="Cinnarios.Tests.SizeCases.CentimetresBecomeMetres(5,8,1,0.05d,0.08d,0.01d)" methodname="CentimetresBecomeMetres" classname="Cinnarios.Tests.SizeCases" runstate="Runnable" seed="1015773763" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000057" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1155" name="SuggestionCases" fullname="Cinnarios.Tests.SuggestionCases" classname="Cinnarios.Tests.SuggestionCases" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.005033" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1163" name="ADifferentColourIsNotTheSameGuide" fullname="Cinnarios.Tests.SuggestionCases.ADifferentColourIsNotTheSameGuide" methodname="ADifferentColourIsNotTheSameGuide" classname="Cinnarios.Tests.SuggestionCases" runstate="Runnable" seed="756460651" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000740" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1156" name="AnEmptyCatalogueReturnsNothing" fullname="Cinnarios.Tests.SuggestionCases.AnEmptyCatalogueReturnsNothing" methodname="AnEmptyCatalogueReturnsNothing" classname="Cinnarios.Tests.SuggestionCases" runstate="Runnable" seed="214281634" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000273" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1157" name="AtMostThreeSuggestionsAreReturned" fullname="Cinnarios.Tests.SuggestionCases.AtMostThreeSuggestionsAreReturned" methodname="AtMostThreeSuggestionsAreReturned" classname="Cinnarios.Tests.SuggestionCases" runstate="Runnable" seed="270750326" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000156" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1161" name="CheaperMeansALowerRecordedPrice" fullname="Cinnarios.Tests.SuggestionCases.CheaperMeansALowerRecordedPrice" methodname="CheaperMeansALowerRecordedPrice" classname="Cinnarios.Tests.SuggestionCases" runstate="Runnable" seed="110671034" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.001440" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1162" name="DearerMeansAHigherRecordedPrice" fullname="Cinnarios.Tests.SuggestionCases.DearerMeansAHigherRecordedPrice" methodname="DearerMeansAHigherRecordedPrice" classname="Cinnarios.Tests.SuggestionCases" runstate="Runnable" seed="645596786" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000315" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1160" name="LargerMeansALargerArea" fullname="Cinnarios.Tests.SuggestionCases.LargerMeansALargerArea" methodname="LargerMeansALargerArea" classname="Cinnarios.Tests.SuggestionCases" runstate="Runnable" seed="1995990098" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000145" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1159" name="SmallerMeansASmallerArea" fullname="Cinnarios.Tests.SuggestionCases.SmallerMeansASmallerArea" methodname="SmallerMeansASmallerArea" classname="Cinnarios.Tests.SuggestionCases" runstate="Runnable" seed="870973119" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000126" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1158" name="SuggestionsNeverRepeatThePrintOnTheWall" fullname="Cinnarios.Tests.SuggestionCases.SuggestionsNeverRepeatThePrintOnTheWall" methodname="SuggestionsNeverRepeatThePrintOnTheWall" classname="Cinnarios.Tests.SuggestionCases" runstate="Runnable" seed="239761969" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000232" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1084" name="TalkCases" fullname="Cinnarios.Tests.TalkCases" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" testcasecount="69" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.027466" total="69" passed="69" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1154" name="TheSentenceChoosesOneAnswer" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" testcasecount="69" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.025474" total="69" passed="69" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1085" name="TheSentenceChoosesOneAnswer(&quot;too big&quot;,&quot;smaller&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;too big&quot;,&quot;smaller&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="613303738" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.001249" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1086" name="TheSentenceChoosesOneAnswer(&quot;too large&quot;,&quot;smaller&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;too large&quot;,&quot;smaller&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1354520377" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000228" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1087" name="TheSentenceChoosesOneAnswer(&quot;smaller please&quot;,&quot;smaller&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;smaller please&quot;,&quot;smaller&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="593701624" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000185" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1088" name="TheSentenceChoosesOneAnswer(&quot;huge&quot;,&quot;smaller&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;huge&quot;,&quot;smaller&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="405818027" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000167" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1089" name="TheSentenceChoosesOneAnswer(&quot;overwhelming&quot;,&quot;smaller&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;overwhelming&quot;,&quot;smaller&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="794351061" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000172" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1090" name="TheSentenceChoosesOneAnswer(&quot;too wide&quot;,&quot;smaller&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;too wide&quot;,&quot;smaller&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1253495305" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000173" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1091" name="TheSentenceChoosesOneAnswer(&quot;too tall&quot;,&quot;smaller&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;too tall&quot;,&quot;smaller&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="484460698" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000173" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1092" name="TheSentenceChoosesOneAnswer(&quot;too small&quot;,&quot;larger&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;too small&quot;,&quot;larger&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="941533443" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000188" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1093" name="TheSentenceChoosesOneAnswer(&quot;larger&quot;,&quot;larger&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;larger&quot;,&quot;larger&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="2131099503" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000162" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1094" name="TheSentenceChoosesOneAnswer(&quot;tiny&quot;,&quot;larger&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;tiny&quot;,&quot;larger&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1464850170" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000173" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1095" name="TheSentenceChoosesOneAnswer(&quot;more presence&quot;,&quot;larger&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;more presence&quot;,&quot;larger&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="457340463" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000157" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1096" name="TheSentenceChoosesOneAnswer(&quot;too little&quot;,&quot;larger&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;too little&quot;,&quot;larger&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="354353939" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000181" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1097" name="TheSentenceChoosesOneAnswer(&quot;expensive&quot;,&quot;cheaper&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;expensive&quot;,&quot;cheaper&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="352941866" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.001618" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1098" name="TheSentenceChoosesOneAnswer(&quot;cheaper&quot;,&quot;cheaper&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;cheaper&quot;,&quot;cheaper&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1938673209" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000167" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1099" name="TheSentenceChoosesOneAnswer(&quot;I can afford it&quot;,&quot;cheaper&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;I can afford it&quot;,&quot;cheaper&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="725990100" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000174" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1100" name="TheSentenceChoosesOneAnswer(&quot;my budget&quot;,&quot;cheaper&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;my budget&quot;,&quot;cheaper&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="2090212274" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000160" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1101" name="TheSentenceChoosesOneAnswer(&quot;the cost&quot;,&quot;cheaper&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;the cost&quot;,&quot;cheaper&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1474430194" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000168" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1102" name="TheSentenceChoosesOneAnswer(&quot;the price&quot;,&quot;cheaper&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;the price&quot;,&quot;cheaper&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1173060377" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000211" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1103" name="TheSentenceChoosesOneAnswer(&quot;more expensive&quot;,&quot;dearer&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;more expensive&quot;,&quot;dearer&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="24324703" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000177" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1104" name="TheSentenceChoosesOneAnswer(&quot;a dearer one&quot;,&quot;dearer&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;a dearer one&quot;,&quot;dearer&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1955906411" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000178" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1105" name="TheSentenceChoosesOneAnswer(&quot;a higher price&quot;,&quot;dearer&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;a higher price&quot;,&quot;dearer&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="906443933" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000193" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1106" name="TheSentenceChoosesOneAnswer(&quot;the colour&quot;,&quot;colour-different&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;the colour&quot;,&quot;colour-different&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="416677859" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000194" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1107" name="TheSentenceChoosesOneAnswer(&quot;the color&quot;,&quot;colour-different&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;the color&quot;,&quot;colour-different&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="156627049" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000164" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1108" name="TheSentenceChoosesOneAnswer(&quot;they clash&quot;,&quot;colour-different&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;they clash&quot;,&quot;colour-different&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="32791734" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000161" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1109" name="TheSentenceChoosesOneAnswer(&quot;too pale&quot;,&quot;colour-different&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;too pale&quot;,&quot;colour-different&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="72481641" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000165" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1110" name="TheSentenceChoosesOneAnswer(&quot;same colour&quot;,&quot;colour-keep&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;same colour&quot;,&quot;colour-keep&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="2147184614" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000168" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1111" name="TheSentenceChoosesOneAnswer(&quot;colour like this&quot;,&quot;colour-keep&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;colour like this&quot;,&quot;colour-keep&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="417456397" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000158" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1112" name="TheSentenceChoosesOneAnswer(&quot;the lighting&quot;,&quot;lighter&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;the lighting&quot;,&quot;lighter&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1722233963" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000173" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1113" name="TheSentenceChoosesOneAnswer(&quot;a lamp&quot;,&quot;lighter&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;a lamp&quot;,&quot;lighter&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1359772123" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000159" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1114" name="TheSentenceChoosesOneAnswer(&quot;bright room&quot;,&quot;lighter&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;bright room&quot;,&quot;lighter&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="2080451694" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000168" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1115" name="TheSentenceChoosesOneAnswer(&quot;dark room&quot;,&quot;deeper&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;dark room&quot;,&quot;deeper&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="762065402" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000162" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1116" name="TheSentenceChoosesOneAnswer(&quot;too dark&quot;,&quot;deeper&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;too dark&quot;,&quot;deeper&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1268895221" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000172" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1117" name="TheSentenceChoosesOneAnswer(&quot;something else&quot;,&quot;piece-different&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;something else&quot;,&quot;piece-different&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1954151782" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000198" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1118" name="TheSentenceChoosesOneAnswer(&quot;other artist&quot;,&quot;piece-different&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;other artist&quot;,&quot;piece-different&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="820875160" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000164" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1119" name="TheSentenceChoosesOneAnswer(&quot;boring&quot;,&quot;piece-different&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;boring&quot;,&quot;piece-different&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="5206362" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000166" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1120" name="TheSentenceChoosesOneAnswer(&quot;not the style&quot;,&quot;piece-different&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;not the style&quot;,&quot;piece-different&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1308564362" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000175" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1121" name="TheSentenceChoosesOneAnswer(&quot;same artist&quot;,&quot;piece-keep&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;same artist&quot;,&quot;piece-keep&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1288042539" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000191" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1122" name="TheSentenceChoosesOneAnswer(&quot;similar work&quot;,&quot;piece-keep&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;similar work&quot;,&quot;piece-keep&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="740724438" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000176" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1123" name="TheSentenceChoosesOneAnswer(&quot;the fit&quot;,&quot;fit&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;the fit&quot;,&quot;fit&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="465165828" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000188" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1124" name="TheSentenceChoosesOneAnswer(&quot;the space&quot;,&quot;fit&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;the space&quot;,&quot;fit&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1481635694" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000170" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1125" name="TheSentenceChoosesOneAnswer(&quot;move it&quot;,&quot;spot&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;move it&quot;,&quot;spot&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1097267984" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000166" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1126" name="TheSentenceChoosesOneAnswer(&quot;another spot&quot;,&quot;spot&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;another spot&quot;,&quot;spot&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="876459197" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000161" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1127" name="TheSentenceChoosesOneAnswer(&quot;different spot&quot;,&quot;spot&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;different spot&quot;,&quot;spot&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1907102264" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000178" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1128" name="TheSentenceChoosesOneAnswer(&quot;place it again&quot;,&quot;spot&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;place it again&quot;,&quot;spot&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1459245419" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000161" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1129" name="TheSentenceChoosesOneAnswer(&quot;place again&quot;,&quot;spot&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;place again&quot;,&quot;spot&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1352625311" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000152" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1130" name="TheSentenceChoosesOneAnswer(&quot;readjust&quot;,&quot;spot&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;readjust&quot;,&quot;spot&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="392104480" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000157" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1131" name="TheSentenceChoosesOneAnswer(&quot;reposition&quot;,&quot;spot&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;reposition&quot;,&quot;spot&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1872623466" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000166" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1132" name="TheSentenceChoosesOneAnswer(&quot;new spot&quot;,&quot;spot&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;new spot&quot;,&quot;spot&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="72442737" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000158" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1133" name="TheSentenceChoosesOneAnswer(&quot;yes&quot;,&quot;stay&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;yes&quot;,&quot;stay&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="263372743" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000168" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1134" name="TheSentenceChoosesOneAnswer(&quot;this one is right&quot;,&quot;stay&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;this one is right&quot;,&quot;stay&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1660775116" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000172" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1135" name="TheSentenceChoosesOneAnswer(&quot;i like it&quot;,&quot;stay&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;i like it&quot;,&quot;stay&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="260625470" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000153" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1136" name="TheSentenceChoosesOneAnswer(&quot;love it&quot;,&quot;stay&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;love it&quot;,&quot;stay&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="529201280" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000162" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1137" name="TheSentenceChoosesOneAnswer(&quot;perfect&quot;,&quot;stay&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;perfect&quot;,&quot;stay&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="832500669" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000154" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1138" name="TheSentenceChoosesOneAnswer(&quot;keep it&quot;,&quot;stay&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;keep it&quot;,&quot;stay&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="283404764" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000158" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1139" name="TheSentenceChoosesOneAnswer(&quot;don't want&quot;,&quot;leave&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;don't want&quot;,&quot;leave&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="46476432" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000175" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1140" name="TheSentenceChoosesOneAnswer(&quot;do not want&quot;,&quot;leave&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;do not want&quot;,&quot;leave&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1756221425" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000165" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1141" name="TheSentenceChoosesOneAnswer(&quot;not this&quot;,&quot;leave&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;not this&quot;,&quot;leave&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="610005227" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000167" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1142" name="TheSentenceChoosesOneAnswer(&quot;hate&quot;,&quot;leave&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;hate&quot;,&quot;leave&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="2120505436" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000165" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1143" name="TheSentenceChoosesOneAnswer(&quot;&quot;,&quot;clarify&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;&quot;,&quot;clarify&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1892931932" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000165" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1144" name="TheSentenceChoosesOneAnswer(&quot;not sure&quot;,&quot;clarify&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;not sure&quot;,&quot;clarify&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="206761993" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000183" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1145" name="TheSentenceChoosesOneAnswer(&quot;unsure&quot;,&quot;clarify&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;unsure&quot;,&quot;clarify&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="248150807" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000158" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1146" name="TheSentenceChoosesOneAnswer(&quot;maybe&quot;,&quot;clarify&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;maybe&quot;,&quot;clarify&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="321822281" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000157" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1147" name="TheSentenceChoosesOneAnswer(&quot;don't know&quot;,&quot;clarify&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;don't know&quot;,&quot;clarify&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1141356866" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000165" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1148" name="TheSentenceChoosesOneAnswer(&quot;what about the frame&quot;,&quot;clarify&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;what about the frame&quot;,&quot;clarify&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1610243355" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000165" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1149" name="TheSentenceChoosesOneAnswer(&quot;who painted this&quot;,&quot;artist&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;who painted this&quot;,&quot;artist&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="114896667" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.001087" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1150" name="TheSentenceChoosesOneAnswer(&quot;what year&quot;,&quot;date&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;what year&quot;,&quot;date&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="748040788" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000183" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1151" name="TheSentenceChoosesOneAnswer(&quot;what is it made of&quot;,&quot;medium&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;what is it made of&quot;,&quot;medium&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="2107281350" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000174" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1152" name="TheSentenceChoosesOneAnswer(&quot;how much is it&quot;,&quot;money&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;how much is it&quot;,&quot;money&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1091662252" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000189" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1153" name="TheSentenceChoosesOneAnswer(&quot;how big is it&quot;,&quot;measure&quot;)" fullname="Cinnarios.Tests.TalkCases.TheSentenceChoosesOneAnswer(&quot;how big is it&quot;,&quot;measure&quot;)" methodname="TheSentenceChoosesOneAnswer" classname="Cinnarios.Tests.TalkCases" runstate="Runnable" seed="1345578746" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000170" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1048" name="TryLinkCases" fullname="Cinnarios.Tests.TryLinkCases" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" testcasecount="14" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.004663" total="14" passed="14" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1064" name="ALinkThatIsNotATryIsRefused" fullname="Cinnarios.Tests.TryLinkCases.ALinkThatIsNotATryIsRefused" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" testcasecount="8" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.002066" total="8" passed="8" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1056" name="ALinkThatIsNotATryIsRefused(&quot;cinnarios-ar://own/photo?w=40&amp;h=50&amp;api=https%3A%2F%2Fcinnarios.onrender.com&quot;)" fullname="Cinnarios.Tests.TryLinkCases.ALinkThatIsNotATryIsRefused(&quot;cinnarios-ar://own/photo?w=40&amp;h=50&amp;api=https%3A%2F%2Fcinnarios.onrender.com&quot;)" methodname="ALinkThatIsNotATryIsRefused" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" seed="1253558854" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000273" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1057" name="ALinkThatIsNotATryIsRefused(&quot;&quot;)" fullname="Cinnarios.Tests.TryLinkCases.ALinkThatIsNotATryIsRefused(&quot;&quot;)" methodname="ALinkThatIsNotATryIsRefused" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" seed="1456864898" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000067" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1058" name="ALinkThatIsNotATryIsRefused(&quot;cinnarios-ar://try/436535&quot;)" fullname="Cinnarios.Tests.TryLinkCases.ALinkThatIsNotATryIsRefused(&quot;cinnarios-ar://try/436535&quot;)" methodname="ALinkThatIsNotATryIsRefused" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" seed="1739889361" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000084" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1059" name="ALinkThatIsNotATryIsRefused(&quot;cinnarios-ar://try/436535?api=ftp%3A%2F%2Ffiles.example&quot;)" fullname="Cinnarios.Tests.TryLinkCases.ALinkThatIsNotATryIsRefused(&quot;cinnarios-ar://try/436535?api=ftp%3A%2F%2Ffiles.example&quot;)" methodname="ALinkThatIsNotATryIsRefused" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" seed="1991568421" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000071" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1060" name="ALinkThatIsNotATryIsRefused(&quot;cinnarios-ar://try/not-a-number?api=https%3A%2F%2Fcinnarios.onrender.com&quot;)" fullname="Cinnarios.Tests.TryLinkCases.ALinkThatIsNotATryIsRefused(&quot;cinnarios-ar://try/not-a-number?api=https%3A%2F%2Fcinnarios.onrender.com&quot;)" methodname="ALinkThatIsNotATryIsRefused" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" seed="696316266" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000058" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1061" name="ALinkThatIsNotATryIsRefused(&quot;cinnarios-ar://try/1234567890123?api=https%3A%2F%2Fcinnarios.onrender.com&quot;)" fullname="Cinnarios.Tests.TryLinkCases.ALinkThatIsNotATryIsRefused(&quot;cinnarios-ar://try/1234567890123?api=https%3A%2F%2Fcinnarios.onrender.com&quot;)" methodname="ALinkThatIsNotATryIsRefused" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" seed="1492619614" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000063" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1062" name="ALinkThatIsNotATryIsRefused(&quot;https://cinnarios.onrender.com/try/436535&quot;)" fullname="Cinnarios.Tests.TryLinkCases.ALinkThatIsNotATryIsRefused(&quot;https://cinnarios.onrender.com/try/436535&quot;)" methodname="ALinkThatIsNotATryIsRefused" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" seed="1154013148" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000050" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1063" name="ALinkThatIsNotATryIsRefused(&quot;cinnarios-ar://try/?api=https%3A%2F%2Fcinnarios.onrender.com&quot;)" fullname="Cinnarios.Tests.TryLinkCases.ALinkThatIsNotATryIsRefused(&quot;cinnarios-ar://try/?api=https%3A%2F%2Fcinnarios.onrender.com&quot;)" methodname="ALinkThatIsNotATryIsRefused" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" seed="1074271865" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000051" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+            <test-suite type="ParameterizedMethod" id="1055" name="ATryLinkKeepsThePaintingAndTheShop" fullname="Cinnarios.Tests.TryLinkCases.ATryLinkKeepsThePaintingAndTheShop" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" testcasecount="6" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.001459" total="6" passed="6" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1049" name="ATryLinkKeepsThePaintingAndTheShop(&quot;cinnarios-ar://try/436535?api=https%3A%2F%2Fcinnarios.onrender.com&quot;,&quot;436535&quot;,&quot;https://cinnarios.onrender.com&quot;)" fullname="Cinnarios.Tests.TryLinkCases.ATryLinkKeepsThePaintingAndTheShop(&quot;cinnarios-ar://try/436535?api=https%3A%2F%2Fcinnarios.onrender.com&quot;,&quot;436535&quot;,&quot;https://cinnarios.onrender.com&quot;)" methodname="ATryLinkKeepsThePaintingAndTheShop" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" seed="1787748257" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000266" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1050" name="ATryLinkKeepsThePaintingAndTheShop(&quot;cinnarios://try/436535?api=https%3A%2F%2Fcinnarios.onrender.com&quot;,&quot;436535&quot;,&quot;https://cinnarios.onrender.com&quot;)" fullname="Cinnarios.Tests.TryLinkCases.ATryLinkKeepsThePaintingAndTheShop(&quot;cinnarios://try/436535?api=https%3A%2F%2Fcinnarios.onrender.com&quot;,&quot;436535&quot;,&quot;https://cinnarios.onrender.com&quot;)" methodname="ATryLinkKeepsThePaintingAndTheShop" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" seed="418444001" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000061" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1051" name="ATryLinkKeepsThePaintingAndTheShop(&quot;cinnarios-ar://try/7?api=http%3A%2F%2Flocalhost%3A3001&quot;,&quot;7&quot;,&quot;http://localhost:3001&quot;)" fullname="Cinnarios.Tests.TryLinkCases.ATryLinkKeepsThePaintingAndTheShop(&quot;cinnarios-ar://try/7?api=http%3A%2F%2Flocalhost%3A3001&quot;,&quot;7&quot;,&quot;http://localhost:3001&quot;)" methodname="ATryLinkKeepsThePaintingAndTheShop" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" seed="1752729128" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000066" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1052" name="ATryLinkKeepsThePaintingAndTheShop(&quot;cinnarios-ar://try/123456789012?api=https%3A%2F%2Fcinnarios.onrender.com&quot;,&quot;123456789012&quot;,&quot;https://cinnarios.onrender.com&quot;)" fullname="Cinnarios.Tests.TryLinkCases.ATryLinkKeepsThePaintingAndTheShop(&quot;cinnarios-ar://try/123456789012?api=https%3A%2F%2Fcinnarios.onrender.com&quot;,&quot;123456789012&quot;,&quot;https://cinnarios.onrender.com&quot;)" methodname="ATryLinkKeepsThePaintingAndTheShop" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" seed="1335688534" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000068" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1053" name="ATryLinkKeepsThePaintingAndTheShop(&quot;cinnarios-ar://try/0?api=https%3A%2F%2Fcinnarios.onrender.com&quot;,&quot;0&quot;,&quot;https://cinnarios.onrender.com&quot;)" fullname="Cinnarios.Tests.TryLinkCases.ATryLinkKeepsThePaintingAndTheShop(&quot;cinnarios-ar://try/0?api=https%3A%2F%2Fcinnarios.onrender.com&quot;,&quot;0&quot;,&quot;https://cinnarios.onrender.com&quot;)" methodname="ATryLinkKeepsThePaintingAndTheShop" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" seed="2109015193" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000058" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1054" name="ATryLinkKeepsThePaintingAndTheShop(&quot;cinnarios-ar://try/436535/?api=https%3A%2F%2Fcinnarios.onrender.com&quot;,&quot;436535&quot;,&quot;https://cinnarios.onrender.com&quot;)" fullname="Cinnarios.Tests.TryLinkCases.ATryLinkKeepsThePaintingAndTheShop(&quot;cinnarios-ar://try/436535/?api=https%3A%2F%2Fcinnarios.onrender.com&quot;,&quot;436535&quot;,&quot;https://cinnarios.onrender.com&quot;)" methodname="ATryLinkKeepsThePaintingAndTheShop" classname="Cinnarios.Tests.TryLinkCases" runstate="Runnable" seed="871050063" result="Passed" start-time="2026-11-28 17:27:04Z" end-time="2026-11-28 17:27:04Z" duration="0.000070" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[Saving results to: /Users/cikirezi/Library/Application Support/DefaultCompany/cinnarios/TestResults.xml
+Saving results to: /Users/cikirezi/Library/Application Support/DefaultCompany/cinnarios/TestResults.xml
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

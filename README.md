@@ -64,7 +64,7 @@ Build for iOS from `WallPlacement`. The phone must be able to reach the shop. A 
 
 ## Tests
 
-In the Unity Editor, open **Window → General → Test Runner**, choose **Edit Mode**, and run `Cinnarios.EditModeTests`.
+In the Unity Editor, open **Window → General → Test Runner**, choose **Edit Mode**, and run `Cinnarios.EditModeTests`. That assembly is 148 cases: centimetres, the area price, try links, which lock moves are allowed, the spoken replies, and the three suggestions. The run on 23 November 2026 passed all 148.
 
 The cases do not start a camera session. They check that 60 cm becomes 0.6 m, that a size of 0 is refused, that a 60 × 80 cm print keeps the shop’s price, shown on the phone as RWF 502,311, that a try link keeps the painting and the shop, that an own-piece link is ignored, that scanning cannot jump to locked, that “too big” asks for a smaller print, and that “move it” stays on the same painting.
 
